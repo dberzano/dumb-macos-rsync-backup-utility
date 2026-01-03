@@ -35,8 +35,8 @@ rsync -avz
       --include /.zsh*
       --include /.bash*
       --exclude /.*
-      /Users/berzano.dc/Devel/de-cf-dnalib/
-      /tmp/TestDirectoryBackup2/
+      /Users/user/somedir/
+      /tmp/destdir/
 """
 
 
