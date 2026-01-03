@@ -1,4 +1,4 @@
-# 🔄 rsync Backup Utility
+# 🔄 rsync backup utility
 
 A simple macOS app to easily backup your data with rsync. Features a clean GUI with progress tracking, speed estimation, and automatic logging.
 
