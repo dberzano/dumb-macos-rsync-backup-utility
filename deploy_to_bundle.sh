@@ -38,6 +38,18 @@ cp rsync_backup_utility.py "$RESOURCES_DIR/"
 echo "Making rsync_backup_utility.py executable..."
 chmod +x "$RESOURCES_DIR/rsync_backup_utility.py"
 
+# Get the app name without .app extension
+APP_NAME=$(basename "$APP_BUNDLE" .app)
+APP_NAME_UNDERSCORES=$(echo "$APP_NAME" | tr ' ' '_')
+
+# Create zip file with maximum compression
+ZIP_FILE="$TEMP_DIR/${APP_NAME_UNDERSCORES}.zip"
+echo "Creating compressed zip file: $ZIP_FILE"
+
+# Change to temp directory to ensure .app is at root of zip
+cd "$TEMP_DIR"
+zip -r -9 -q "$ZIP_FILE" "$(basename "$APP_BUNDLE")"
+
 echo "Deployment complete!"
 echo "Opening Finder at: $TEMP_DIR"
 

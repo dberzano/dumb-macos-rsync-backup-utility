@@ -30,9 +30,12 @@ Run the deployment script to package the app:
 This will:
 - Unpack the app bundle
 - Copy the Python script into the app
+- Create a compressed zip file for distribution
 - Open Finder at the app location
 
-You can then drag the app to your Applications folder.
+Finder will open in a directory containing:
+- **The .app file** - Ready to be tested locally or dragged to your Applications folder
+- **The .zip file** - Ready to be sent to other users for distribution
 
 **Note**: The app bundle is courtesy of [Platypus](https://sveinbjorn.org/platypus), a fantastic tool for creating native macOS apps from scripts.
 
