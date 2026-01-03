@@ -7,6 +7,14 @@ A simple macOS app to easily backup your data with rsync. Features a clean GUI w
 - **uv** - Python package manager ([install here](https://docs.astral.sh/uv/))
 - macOS (tested on Tahoe)
 
+## 🛠️ Development
+
+To check and reformat the code with ruff:
+
+```bash
+ruff check --select I,F401 --fix rsync_backup_utility.py && ruff format rsync_backup_utility.py
+```
+
 ## ⚙️ Configuration
 
 Edit the `RSYNC_COMMAND` variable in `rsync_backup_utility.py` to configure your source/destination paths and rsync options.
