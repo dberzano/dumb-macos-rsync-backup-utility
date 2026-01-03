@@ -1,0 +1,46 @@
+# 🔄 rsync Backup Utility
+
+A simple macOS app to easily backup your data with rsync. Features a clean GUI with progress tracking, speed estimation, and automatic logging.
+
+## 🎯 Requirements
+
+- **uv** - Python package manager ([install here](https://docs.astral.sh/uv/))
+- macOS (tested on Tahoe)
+
+## ⚙️ Configuration
+
+Edit the `RSYNC_COMMAND` variable in `rsync_backup_utility.py` to configure your source/destination paths and rsync options.
+
+## 🚀 Deployment
+
+Run the deployment script to package the app:
+
+```bash
+./deploy_to_bundle.sh
+```
+
+This will:
+- Unpack the app bundle
+- Copy the Python script into the app
+- Open Finder at the app location
+
+You can then drag the app to your Applications folder.
+
+**Note**: The app bundle is courtesy of [Platypus](https://sveinbjorn.org/platypus), a fantastic tool for creating native macOS apps from scripts.
+
+## 📝 Logs
+
+Backup logs are automatically saved to `~/.rsync_backups_logs/` organized by date (e.g., `2026/01/`). You can open the logs folder from the application itself.
+
+Log filenames follow this pattern:
+- **In progress**: `inprogress_YYYY-MM-DD-HH-MM-SS_out.txt` / `_err.txt`
+- **Success**: `YYYY-MM-DD-HH-MM-SS_successful_out.txt` / `_err.txt`
+- **Failed**: `YYYY-MM-DD-HH-MM-SS_failedN_out.txt` / `_err.txt` (where N is the exit code)
+
+## ⚠️ Disclaimer
+
+This is a personal project I made for my own use. It's not really meant to be distributed or used by others, but feel free to adapt it if you find it useful! 😄 Also, a lot of ✨ vibe coding ✨ was used.
+
+## 📄 License
+
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0).
